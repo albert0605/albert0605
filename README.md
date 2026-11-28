@@ -16,7 +16,7 @@ Cybersecurity Consulting Advisor · Zero Trust & AI Security · Governance & Com
 ## 零信任研究成果｜Zero Trust Highlights
 
 - 🏅 **中華民國發明專利 I942289**｜業務風險驅動之零信任動態驗證技術（Risk-Adaptive Zero Trust Authentication），2026
-- ✅ **ZTMM 零信任成熟度評估方法論暨實務成果**｜通過台灣資訊安全協會（TWISA）第三方專業審查：方法論驗證、實務結果驗證雙項通過（2026），擔任方法論設計者
+- ✅ **ZTMM 零信任成熟度評估方法論暨實務成果**｜通過台灣資訊安全協會（TWISA）第三方專業審查：方法論驗證、實務結果驗證雙項通過（2026），為方法論設計團隊成員之一
 
 → 詳細說明：[albert0605.github.io/zero-trust/](https://albert0605.github.io/zero-trust/)
 
